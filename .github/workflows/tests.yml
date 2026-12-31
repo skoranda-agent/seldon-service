@@ -142,7 +142,7 @@ jobs:
             package: seldon-modular
             build-args: |
               MODEL_PACKAGE=seldon-modular-model
-              SELDON_CORE_REF=v1.3.0
+              SELDON_CORE_REF=v0.0.0-missing
     services:
       db: *db
     steps:
