@@ -184,3 +184,4 @@ Wasserman, Daniel W. Apley, Gautham Narayan, and Noelle I. Samia. "SELDON:
 Supernova Explosions Learned by Deep ODE Networks." In *Proceedings of the AAAI
 Conference on Artificial Intelligence*, vol. 40, no. 32, pp. 26922-26930. 2026.
 GitHub: <https://github.com/skai-institute/seldon>
+Trial line.
