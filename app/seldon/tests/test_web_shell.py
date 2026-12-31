@@ -362,3 +362,11 @@ class TeamPageTests(TestCase):
                     if member.get("portrait"):
                         with self.subTest(path=path.name, member=member["name"]):
                             self.assertTrue((portraits / member["portrait"]).is_file())
+
+
+class TrialTests(SimpleTestCase):
+    """Fails on purpose."""
+
+    def test_fails(self) -> None:
+        """Always."""
+        self.fail("trial")
